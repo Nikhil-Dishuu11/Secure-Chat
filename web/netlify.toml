@@ -1,0 +1,13 @@
+[build]
+  publish = "/"
+  command = "echo 'No build step required'"
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[dev]
+  command = "npx serve ."
+  port = 3000
+  targetPort = 3000
